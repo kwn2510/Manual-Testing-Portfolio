@@ -1,13 +1,12 @@
 # Manual-Testing-Portfolio
 Portfolio showcase for Manual Testing, Test Cases, Bug Reports, and API Testing.
 ## Skills
-- **Manual Testing:** Requirement Analysis, Test Scenario / Test Case, Functional Testing, UI Testing, Web Testing, Bug Reporting, Retest / Confirmation Testing.
-- **SQL:** Có khả năng sử dụng SELECT, JOIN, WHERE, GROUP BY, HAVING, ORDER BY để truy vấn và kiểm tra dữ liệu phục vụ quá trình Testing.
-- **Nắm vững:** SDLC, STLC, Bug life cycle, Test Levels, Test Types.
-- **Công cụ:** Redmine, Postman, Figma, Mindmup.
-- **AI hỗ trợ Testing:** Sử dụng Claude/ChatGPT/Gemini để tham khảo khi phân tích Requirement, gợi ý Test Scenario và rà soát trường hợp kiểm thử, kết quả được kiểm tra lại trước khi sử dụng.
-- **Hiểu rõ:** Quy trình phát triển phần mềm theo phương pháp Agile/Scrum.
-
+- Manual Testing: Requirement Analysis, Test Scenario/Test Case, Functional Testing, UI Testing, Web/Mobile Testing, Bug Reporting.
+- Test Design Technique: Boundary Value Analysis, Equivalence Partitioning.
+- SQL: Sử dụng SELECT, JOIN, WHERE, GROUP BY, HAVING, ORDER BY để truy vấn và kiểm tra dữ liệu phục vụ Testing.
+- Kiến thức nền tảng: SDLC, STLC, Bug Life Cycle, Test Levels, Test Types; quy trình Agile/Scrum.
+- Công cụ: Redmine, Figma, Postman, Mindmup.
+- AI hỗ trợ Testing: Sử dụng Claude/Gemini để tham khảo khi phân tích Requirement, gợi ý Test Scenario và rà soát trường hợp kiểm thử; kiểm tra lại kết quả trước khi sử dụng.
 ## Projects
 
 ### 1. BookStore Website (T9/2026 - T10/2026)
